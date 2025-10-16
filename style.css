@@ -1,7 +1,7 @@
 header{
     display:flex;
     height:80px;
-    background-color: #2c2ceb;
+    background-color: #aaaab0;
 }
 li{
     list-style-type: none;
@@ -15,3 +15,4 @@ ul{
 body{
     margin:0px
 }
+
